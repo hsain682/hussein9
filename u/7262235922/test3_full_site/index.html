@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZDCSJ2 HOST - موقع تجريبي متكامل</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="brand">ZDCSJ2 HOST</a>
+            <nav class="nav-links" id="navLinks">
+                <a href="#home">الرئيسية</a>
+                <a href="#preview">معاينة الصورة</a>
+                <a href="#features">المميزات</a>
+                <a href="#test">الاختبار</a>
+            </nav>
+            <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <span class="badge">اختبار الاستضافة الكامل #3</span>
+                <h1>أهلاً بك في ZDCSJ2 HOST</h1>
+                <p class="hero-text">هذا موقع تجريبي متكامل يحتوي على ملفات HTML وCSS وJavaScript بالإضافة إلى صورة محلية مرفقة لاختبار الرفع والاستضافة بنجاح.</p>
+                <div class="hero-actions">
+                    <button id="heroTestBtn" class="btn btn-primary">اضغط لاختبار الموقع</button>
+                    <a href="#preview" class="btn btn-outline">عرض الصورة المرفقة</a>
+                </div>
+                <p id="testMessage" class="test-message" aria-live="polite"></p>
+            </div>
+        </section>
+
+        <section id="preview" class="section">
+            <div class="container">
+                <h2 class="section-title">اختبار عرض الصورة المحلية</h2>
+                <p class="section-subtitle">هذه الصورة مخزنة داخل مجلد <code>images/host-banner.png</code> ولا تعتمد على أي رابط خارجي.</p>
+                <div class="image-card">
+                    <img src="images/host-banner.png" alt="صورة تجريبية لموقع ZDCSJ2 HOST" class="banner-img">
+                    <div class="image-caption">تم تحميل الصورة بنجاح من ملفات الموقع المحلية.</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">مكونات الموقع التجريبي</h2>
+                <div class="grid">
+                    <div class="feature-card">
+                        <h3>HTML5 عربي</h3>
+                        <p>هيكل متكامل يدعم اتجاه RTL ويتوافق مع جميع المتصفحات الحديثة.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>CSS3 متجاوب</h3>
+                        <p>تصميم أزرق وأبيض أنيق يتكيف بسلاسة مع شاشات الهواتف والحاسوب.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>JavaScript تفاعلي</h3>
+                        <p>أزرار وقائمة تنقل متجاوبة مع رسالة تأكيد فورية عند الاختبار.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="test" class="section">
+            <div class="container">
+                <div class="cta-box">
+                    <h2>جاهز لتأكيد الاختبار؟</h2>
+                    <p>اضغط على الزر أدناه للتحقق من عمل JavaScript وتفاعل الصفحة.</p>
+                    <button id="footerTestBtn" class="btn btn-white">تأكيد نجاح الاختبار</button>
+                    <p id="ctaMessage" class="cta-message" aria-live="polite"></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>© ZDCSJ2 HOST - جميع الحقوق محفوظة.</p>
+            <p>المطور: <a href="https://t.me/o_i1v" target="_blank" rel="noopener noreferrer">@o_i1v</a>.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
